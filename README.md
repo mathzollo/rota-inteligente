@@ -1,7 +1,7 @@
 # 🛵 Rota Inteligente: Otimização de Entregas com Algoritmos de IA
 
 > Trabalho da disciplina **Artificial Intelligence Fundamentals**
-> **Autor:** _<seu nome>_ · **Curso:** Engenharia da Computação · **Vídeo pitch:** _<link do YouTube>_
+> **Autor:** _<Matheus Zollo>_ · **Curso:** Engenharia da Computação ·
 
 Solução de IA para a **Sabor Express**, uma empresa (fictícia) de delivery de comida que, nos horários de pico,
 sofre com atrasos, gasto extra de combustível e clientes insatisfeitos porque os entregadores definem as rotas
