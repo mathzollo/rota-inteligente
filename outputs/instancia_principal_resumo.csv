@@ -1,0 +1,6 @@
+cenario,makespan,tempo_total,km_total,makespan_melhora_pct,tempo_total_melhora_pct,km_total_melhora_pct
+Manual (baseline),178.153,460.708,139.19,0.0,0.0,0.0
+"Rota otimizada, sem clustering",126.146,320.515,90.333,29.192,30.43,35.101
+"K-Means, ordem de chegada",132.113,362.816,108.37,25.843,21.248,22.142
+K-Means + A* + 2-opt (proposta),80.626,228.663,61.392,54.744,50.367,55.893
+K-Means + ótimo exato por cluster,78.128,215.251,56.985,56.146,53.278,59.06

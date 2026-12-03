@@ -1,0 +1,31 @@
+id,nome,x_km,y_km,tipo
+1,Vila Mariana,-0.191,0.324,bairro
+2,Jardim Aurora,1.338,0.143,bairro
+3,Vila Nova,2.91,-0.177,bairro
+4,Santa Luzia,5.149,-0.203,bairro
+5,Boa Vista,6.499,-0.029,bairro
+6,Alto da Serra,7.967,-0.004,bairro
+7,Bela Vista,-0.215,1.831,bairro
+8,Parque das Flores,1.313,1.414,bairro
+9,São José,2.864,1.437,bairro
+10,Cidade Jardim,4.735,1.881,bairro
+11,Vila Rica,6.315,1.33,bairro
+12,Lapa Nova,7.831,1.944,bairro
+13,Santo Antônio,-0.306,3.284,bairro
+14,Jardim Europa,1.514,3.313,bairro
+15,Centro,3.087,3.334,deposito
+16,Praça da Matriz,4.798,3.305,bairro
+17,Bom Retiro,6.681,3.257,bairro
+18,Vila Esperança,7.749,2.895,bairro
+19,Jardim das Palmeiras,0.312,4.792,bairro
+20,Morro Verde,1.386,5.112,bairro
+21,Vila Operária,3.255,4.96,bairro
+22,Parque Industrial,5.067,4.65,bairro
+23,Sol Nascente,6.3,5.065,bairro
+24,Jardim América,7.744,4.985,bairro
+25,Vila Santa Rita,-0.282,6.533,bairro
+26,Bairro do Carmo,1.742,6.715,bairro
+27,Vila Cruzeiro,3.44,6.403,bairro
+28,Jardim Primavera,4.588,6.155,bairro
+29,Vila Progresso,6.42,6.407,bairro
+30,Terminal Rodoviário,7.7,6.682,bairro

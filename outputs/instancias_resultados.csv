@@ -1,0 +1,151 @@
+instancia,cenario,makespan,tempo_total,tempo_viagem,km_total,aproximada
+100,Manual (baseline),163.323,441.111,387.111,137.635,False
+100,"Rota otimizada, sem clustering",112.928,314.173,260.173,94.266,False
+100,"K-Means, ordem de chegada",114.259,276.081,222.081,79.584,False
+100,K-Means + A* + 2-opt (proposta),89.93,220.427,166.427,60.007,False
+100,K-Means + ótimo exato por cluster,78.06,208.557,154.557,55.485,False
+101,Manual (baseline),142.98,388.558,334.558,119.134,False
+101,"Rota otimizada, sem clustering",108.573,282.523,228.523,82.153,False
+101,"K-Means, ordem de chegada",113.789,307.328,253.328,90.415,False
+101,K-Means + A* + 2-opt (proposta),75.53,206.177,152.177,52.546,False
+101,K-Means + ótimo exato por cluster,75.53,206.177,152.177,52.546,False
+102,Manual (baseline),155.721,409.08,355.08,125.057,False
+102,"Rota otimizada, sem clustering",118.041,306.025,252.025,92.691,False
+102,"K-Means, ordem de chegada",136.187,315.262,261.262,92.702,False
+102,K-Means + A* + 2-opt (proposta),95.132,217.433,163.433,60.021,False
+102,K-Means + ótimo exato por cluster,83.262,205.562,151.562,55.499,False
+103,Manual (baseline),157.317,423.145,369.145,126.449,False
+103,"Rota otimizada, sem clustering",107.713,294.828,240.828,86.388,False
+103,"K-Means, ordem de chegada",163.224,298.762,244.762,86.155,False
+103,K-Means + A* + 2-opt (proposta),89.286,209.822,155.822,54.996,False
+103,K-Means + ótimo exato por cluster,89.286,209.822,155.822,54.996,False
+104,Manual (baseline),160.31,434.806,380.806,134.523,False
+104,"Rota otimizada, sem clustering",128.514,327.166,273.166,101.381,False
+104,"K-Means, ordem de chegada",163.687,369.022,315.022,108.975,False
+104,K-Means + A* + 2-opt (proposta),107.316,237.71,183.71,67.034,False
+104,K-Means + ótimo exato por cluster,101.491,231.884,177.884,64.823,False
+105,Manual (baseline),164.336,440.567,386.567,140.158,False
+105,"Rota otimizada, sem clustering",105.297,310.894,256.894,94.308,False
+105,"K-Means, ordem de chegada",113.989,311.078,257.078,96.101,False
+105,K-Means + A* + 2-opt (proposta),70.543,204.533,150.533,55.767,False
+105,K-Means + ótimo exato por cluster,70.543,204.533,150.533,55.767,False
+106,Manual (baseline),168.139,444.765,390.765,137.51,False
+106,"Rota otimizada, sem clustering",116.283,331.477,277.477,98.348,False
+106,"K-Means, ordem de chegada",119.308,296.527,242.527,85.109,False
+106,K-Means + A* + 2-opt (proposta),81.13,198.951,144.951,52.277,False
+106,K-Means + ótimo exato por cluster,81.13,198.951,144.951,52.277,False
+107,Manual (baseline),153.614,421.889,367.889,125.608,False
+107,"Rota otimizada, sem clustering",118.177,327.034,273.034,96.755,False
+107,"K-Means, ordem de chegada",100.338,289.505,235.505,83.994,False
+107,K-Means + A* + 2-opt (proposta),80.734,212.01,158.01,58.043,False
+107,K-Means + ótimo exato por cluster,75.128,206.084,152.084,53.957,False
+108,Manual (baseline),176.582,439.089,385.089,137.286,False
+108,"Rota otimizada, sem clustering",97.163,290.185,236.185,86.823,False
+108,"K-Means, ordem de chegada",110.997,310.803,256.803,92.679,False
+108,K-Means + A* + 2-opt (proposta),81.397,210.236,156.236,56.249,False
+108,K-Means + ótimo exato por cluster,78.376,207.214,153.214,54.989,False
+109,Manual (baseline),160.514,424.603,370.603,136.373,False
+109,"Rota otimizada, sem clustering",112.57,302.986,248.986,90.84,False
+109,"K-Means, ordem de chegada",106.77,291.297,237.297,85.424,False
+109,K-Means + A* + 2-opt (proposta),76.028,210.67,156.67,55.946,False
+109,K-Means + ótimo exato por cluster,76.028,202.691,148.691,53.179,False
+110,Manual (baseline),137.676,377.084,323.084,110.164,False
+110,"Rota otimizada, sem clustering",98.344,274.461,220.461,79.109,False
+110,"K-Means, ordem de chegada",135.274,274.782,220.782,73.618,False
+110,K-Means + A* + 2-opt (proposta),88.199,196.723,142.723,49.635,False
+110,K-Means + ótimo exato por cluster,88.199,196.723,142.723,49.635,False
+111,Manual (baseline),212.685,494.868,440.868,150.755,False
+111,"Rota otimizada, sem clustering",124.777,322.146,268.146,93.541,False
+111,"K-Means, ordem de chegada",142.876,297.587,243.587,84.042,False
+111,K-Means + A* + 2-opt (proposta),106.708,231.355,177.355,62.637,False
+111,K-Means + ótimo exato por cluster,84.213,208.86,154.86,55.705,False
+112,Manual (baseline),148.141,381.444,327.444,118.738,False
+112,"Rota otimizada, sem clustering",108.849,299.599,245.599,91.314,False
+112,"K-Means, ordem de chegada",127.761,316.214,262.214,93.493,False
+112,K-Means + A* + 2-opt (proposta),76.958,210.542,156.542,57.854,False
+112,K-Means + ótimo exato por cluster,75.517,202.191,148.191,54.593,False
+113,Manual (baseline),173.197,421.676,367.676,130.995,False
+113,"Rota otimizada, sem clustering",112.602,282.904,228.904,82.548,False
+113,"K-Means, ordem de chegada",130.859,294.271,240.271,85.139,False
+113,K-Means + A* + 2-opt (proposta),89.828,211.773,157.773,57.332,False
+113,K-Means + ótimo exato por cluster,89.828,211.773,157.773,57.332,False
+114,Manual (baseline),171.734,451.505,397.505,144.334,False
+114,"Rota otimizada, sem clustering",110.646,297.374,243.374,88.261,False
+114,"K-Means, ordem de chegada",125.011,323.498,269.498,99.967,False
+114,K-Means + A* + 2-opt (proposta),74.948,202.132,148.132,52.842,False
+114,K-Means + ótimo exato por cluster,74.948,202.132,148.132,52.842,False
+115,Manual (baseline),147.696,371.079,317.079,106.755,False
+115,"Rota otimizada, sem clustering",110.282,281.416,227.416,78.809,False
+115,"K-Means, ordem de chegada",127.831,302.675,248.675,88.115,False
+115,K-Means + A* + 2-opt (proposta),70.494,206.766,152.766,55.064,False
+115,K-Means + ótimo exato por cluster,70.494,203.88,149.88,54.072,False
+116,Manual (baseline),148.569,365.814,311.814,109.48,False
+116,"Rota otimizada, sem clustering",119.79,311.523,257.523,88.05,False
+116,"K-Means, ordem de chegada",123.21,302.222,248.222,88.995,False
+116,K-Means + A* + 2-opt (proposta),94.19,238.267,184.267,64.793,False
+116,K-Means + ótimo exato por cluster,85.49,224.133,170.133,58.769,False
+117,Manual (baseline),162.285,423.521,369.521,135.308,False
+117,"Rota otimizada, sem clustering",111.191,329.224,275.224,98.668,False
+117,"K-Means, ordem de chegada",147.768,355.973,301.973,109.752,False
+117,K-Means + A* + 2-opt (proposta),92.615,245.279,191.279,71.201,False
+117,K-Means + ótimo exato por cluster,89.897,233.409,179.409,66.679,False
+118,Manual (baseline),178.58,458.082,404.082,145.137,False
+118,"Rota otimizada, sem clustering",99.358,283.531,229.531,82.045,False
+118,"K-Means, ordem de chegada",126.323,313.246,259.246,94.213,False
+118,K-Means + A* + 2-opt (proposta),71.95,202.036,148.036,54.263,False
+118,K-Means + ótimo exato por cluster,71.95,202.036,148.036,54.263,False
+119,Manual (baseline),167.379,481.518,427.518,155.305,False
+119,"Rota otimizada, sem clustering",116.558,335.408,281.408,100.836,False
+119,"K-Means, ordem de chegada",103.297,291.551,237.551,85.248,False
+119,K-Means + A* + 2-opt (proposta),86.435,220.941,166.941,61.945,False
+119,K-Means + ótimo exato por cluster,73.749,200.271,146.271,53.221,False
+120,Manual (baseline),152.125,380.588,326.588,116.836,False
+120,"Rota otimizada, sem clustering",118.708,278.758,224.758,79.156,False
+120,"K-Means, ordem de chegada",168.56,305.923,251.923,88.343,False
+120,K-Means + A* + 2-opt (proposta),106.456,221.98,167.98,59.901,False
+120,K-Means + ótimo exato por cluster,100.91,216.434,162.434,58.226,False
+121,Manual (baseline),179.229,462.491,408.491,143.697,False
+121,"Rota otimizada, sem clustering",107.415,294.472,240.472,88.78,False
+121,"K-Means, ordem de chegada",126.313,294.995,240.995,86.19,False
+121,K-Means + A* + 2-opt (proposta),82.993,211.112,157.112,56.187,False
+121,K-Means + ótimo exato por cluster,82.993,211.112,157.112,56.187,False
+122,Manual (baseline),124.636,370.651,316.651,116.095,False
+122,"Rota otimizada, sem clustering",108.408,305.648,251.648,89.634,False
+122,"K-Means, ordem de chegada",121.525,309.991,255.991,93.632,False
+122,K-Means + A* + 2-opt (proposta),79.934,217.428,163.428,59.124,False
+122,K-Means + ótimo exato por cluster,79.934,215.05,161.05,59.072,False
+123,Manual (baseline),179.913,464.101,410.101,144.044,False
+123,"Rota otimizada, sem clustering",114.205,301.637,247.637,89.167,False
+123,"K-Means, ordem de chegada",138.942,319.386,265.386,89.781,False
+123,K-Means + A* + 2-opt (proposta),80.465,218.793,164.793,59.568,False
+123,K-Means + ótimo exato por cluster,73.304,206.893,152.893,54.706,False
+124,Manual (baseline),145.572,398.907,344.907,125.509,False
+124,"Rota otimizada, sem clustering",104.64,294.482,240.482,89.075,False
+124,"K-Means, ordem de chegada",120.029,316.888,262.888,92.175,False
+124,K-Means + A* + 2-opt (proposta),84.195,210.912,156.912,55.974,False
+124,K-Means + ótimo exato por cluster,84.195,210.912,156.912,55.974,False
+125,Manual (baseline),171.772,467.046,413.046,144.779,False
+125,"Rota otimizada, sem clustering",111.983,314.206,260.206,96.788,False
+125,"K-Means, ordem de chegada",146.689,291.876,237.876,82.998,False
+125,K-Means + A* + 2-opt (proposta),103.366,218.666,164.666,58.901,False
+125,K-Means + ótimo exato por cluster,103.366,218.666,164.666,58.901,False
+126,Manual (baseline),162.374,395.455,341.455,125.586,False
+126,"Rota otimizada, sem clustering",106.854,290.358,236.358,86.045,False
+126,"K-Means, ordem de chegada",155.549,331.567,277.567,97.123,False
+126,K-Means + A* + 2-opt (proposta),83.286,216.07,162.07,56.914,False
+126,K-Means + ótimo exato por cluster,82.559,213.774,159.774,57.396,False
+127,Manual (baseline),160.26,395.625,341.625,121.568,False
+127,"Rota otimizada, sem clustering",117.041,322.943,268.943,101.632,False
+127,"K-Means, ordem de chegada",205.098,322.562,268.562,96.29,False
+127,K-Means + A* + 2-opt (proposta),102.67,212.15,158.15,58.492,False
+127,K-Means + ótimo exato por cluster,95.676,205.156,151.156,56.813,False
+128,Manual (baseline),167.649,413.601,359.601,129.309,False
+128,"Rota otimizada, sem clustering",109.077,296.748,242.748,89.05,False
+128,"K-Means, ordem de chegada",137.09,271.656,217.656,77.243,False
+128,K-Means + A* + 2-opt (proposta),99.521,205.045,151.045,53.147,False
+128,K-Means + ótimo exato por cluster,98.46,203.984,149.984,54.768,False
+129,Manual (baseline),159.797,443.593,389.593,138.435,False
+129,"Rota otimizada, sem clustering",105.559,291.06,237.06,84.289,False
+129,"K-Means, ordem de chegada",104.616,286.739,232.739,84.017,False
+129,K-Means + A* + 2-opt (proposta),72.38,200.283,146.283,51.574,False
+129,K-Means + ótimo exato por cluster,72.308,197.785,143.785,48.783,False

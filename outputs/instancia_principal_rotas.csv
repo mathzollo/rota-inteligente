@@ -1,0 +1,16 @@
+cenario,entregador,n_paradas,paradas,tempo_viagem_min,tempo_total_min,km
+Manual (baseline),1,6,22 > 25 > 27 > 19 > 2 > 30,152.6,170.6,53.339
+Manual (baseline),2,6,4 > 9 > 5 > 3 > 28 > 21,93.956,111.956,32.827
+Manual (baseline),3,6,1 > 8 > 29 > 14 > 18 > 26,160.153,178.153,53.024
+"Rota otimizada, sem clustering",1,6,25 > 19 > 27 > 30 > 22 > 2,108.146,126.146,33.612
+"Rota otimizada, sem clustering",2,6,5 > 4 > 3 > 9 > 28 > 21,68.096,86.096,23.934
+"Rota otimizada, sem clustering",3,6,18 > 29 > 26 > 1 > 8 > 14,90.273,108.273,32.787
+"K-Means, ordem de chegada",1,6,25 > 27 > 19 > 14 > 21 > 26,114.113,132.113,35.551
+"K-Means, ordem de chegada",2,7,4 > 1 > 9 > 8 > 5 > 3 > 2,99.725,120.725,39.385
+"K-Means, ordem de chegada",3,5,22 > 29 > 28 > 18 > 30,94.978,109.978,33.434
+K-Means + A* + 2-opt (proposta),1,6,14 > 26 > 25 > 19 > 27 > 21,55.752,73.752,16.903
+K-Means + A* + 2-opt (proposta),2,7,5 > 4 > 1 > 8 > 2 > 3 > 9,59.626,80.626,23.89
+K-Means + A* + 2-opt (proposta),3,5,28 > 22 > 29 > 30 > 18,59.286,74.286,20.599
+K-Means + ótimo exato por cluster,1,6,21 > 27 > 26 > 25 > 19 > 14,44.837,62.837,15.287
+K-Means + ótimo exato por cluster,2,7,9 > 5 > 4 > 3 > 2 > 1 > 8,57.128,78.128,21.099
+K-Means + ótimo exato por cluster,3,5,28 > 22 > 29 > 30 > 18,59.286,74.286,20.599

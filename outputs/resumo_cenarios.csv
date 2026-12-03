@@ -1,0 +1,6 @@
+cenario,makespan_media,makespan_dp,makespan_melhora_pct,tempo_total_media,tempo_total_dp,tempo_total_melhora_pct,km_total_media,km_total_dp,km_total_melhora_pct,vitorias_makespan_pct
+Manual (baseline),161.804,16.117,0.0,422.875,35.065,0.0,131.085,12.649,0.0,0.0
+"Rota otimizada, sem clustering",111.385,7.186,30.587,303.173,17.329,27.958,90.025,6.7,30.906,100.0
+"K-Means, ordem de chegada",131.906,22.867,17.808,306.309,21.271,27.058,89.717,8.011,30.964,86.667
+K-Means + A* + 2-opt (proposta),86.487,11.344,46.171,214.207,11.774,49.011,57.674,4.658,55.629,100.0
+K-Means + ótimo exato por cluster,82.894,9.685,48.293,208.888,8.964,50.251,55.715,3.654,57.099,100.0

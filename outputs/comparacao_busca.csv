@@ -1,0 +1,5 @@
+algoritmo,tempo_medio_min,km_medio,expandidos_medio,pct_otimo,ms_por_consulta
+BFS,20.092,7.018,16.0,59.425,0.014
+DFS,69.672,25.729,16.0,13.678,0.024
+Dijkstra,18.883,6.822,16.0,100.0,0.036
+A*,18.883,6.822,11.102,100.0,0.044
